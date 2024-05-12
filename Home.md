@@ -1,1 +1,1 @@
-Welcome to the ASSFont wiki!
+关于 ASSFun 中视频混流及字幕生成的详细说明。
